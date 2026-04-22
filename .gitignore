@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual envs
+.venv/
+.venv-*/
+.venv_*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face / local caches (optional, uncomment if needed)
+# .cache/
+# hf_cache/
+
+# OS
+.DS_Store
+Thumbs.db

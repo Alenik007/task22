@@ -1,0 +1,4 @@
+metric,base,fine_tuned
+exact_match,0.0,0.0
+field_level_accuracy,0.0,0.17708333333333334
+json_validity,1.0,1.0

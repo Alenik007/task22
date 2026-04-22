@@ -1,0 +1,126 @@
+[
+  {
+    "input":"CloudForge secured new investment and opened offices in India.",
+    "expected":{
+      "task_type":"topic_classification",
+      "label":"business",
+      "confidence":"high",
+      "evidence":"CloudForge secured new investment"
+    },
+    "base_output":{
+      "task_type":"news",
+      "label":"business news",
+      "confidence":95,
+      "evidence":"CloudForge secured new investment and opened offices in India."
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"investment"
+    },
+    "comment":"fine-tuned improved field-level match"
+  },
+  {
+    "input":"Parliament in India passed an emergency law after debate.",
+    "expected":{
+      "task_type":"topic_classification",
+      "label":"world",
+      "confidence":"high",
+      "evidence":"Parliament in India passed law"
+    },
+    "base_output":{
+      "task_type":"information_extraction",
+      "label":"Parliament in India passed an emergency law after debate.",
+      "confidence":100,
+      "evidence":[
+        {
+          "source":"Indian parliament website",
+          "timestamp":"2023-04-05T14:00:00Z",
+          "details":"The Indian parliament passed the Emergency Provisions Act (EPRA) on April 5, 2023."
+        }
+      ]
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"passed"
+    },
+    "comment":"fine-tuned improved field-level match"
+  },
+  {
+    "input":"I am relieved and excited about the new offer.",
+    "expected":{
+      "task_type":"emotion_detection",
+      "label":"joy",
+      "confidence":"high",
+      "evidence":"relieved and excited"
+    },
+    "base_output":{
+      "task_type":"text",
+      "label":"positive_emotion",
+      "confidence":0.95,
+      "evidence":"I am relieved and excited"
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"relieved"
+    },
+    "comment":"fine-tuned improved field-level match"
+  },
+  {
+    "input":"BioPulse secured new investment and opened offices in Kenya.",
+    "expected":{
+      "task_type":"topic_classification",
+      "label":"business",
+      "confidence":"high",
+      "evidence":"BioPulse secured new investment"
+    },
+    "base_output":{
+      "task_type":"news_event",
+      "label":"Investment_and_Offices_Opening",
+      "confidence":95,
+      "evidence":[
+        "BioPulse secured new investment",
+        "opened offices in Kenya"
+      ]
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"new investment"
+    },
+    "comment":"fine-tuned improved field-level match"
+  },
+  {
+    "input":"Parliament in Kenya passed an emergency law after debate.",
+    "expected":{
+      "task_type":"topic_classification",
+      "label":"world",
+      "confidence":"high",
+      "evidence":"Parliament in Kenya passed law"
+    },
+    "base_output":{
+      "task_type":"information_extraction",
+      "label":"Parliament in Kenya passed an emergency law after debate.",
+      "confidence":1,
+      "evidence":[
+        {
+          "source":"Kenya's National Assembly website",
+          "timestamp":"2023-04-05T14:00:00Z"
+        }
+      ]
+    },
+    "tuned_output":{
+      "task_type":"sentiment_analysis",
+      "label":"negative",
+      "confidence":"high",
+      "evidence":"emergency law"
+    },
+    "comment":"fine-tuned improved field-level match"
+  }
+]

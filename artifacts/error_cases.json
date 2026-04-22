@@ -1,0 +1,121 @@
+[
+  {
+    "input":"CloudForge secured new investment and opened offices in India.",
+    "expected":{
+      "task_type":"topic_classification",
+      "label":"business",
+      "confidence":"high",
+      "evidence":"CloudForge secured new investment"
+    },
+    "base_output":{
+      "task_type":"news",
+      "label":"business news",
+      "confidence":95,
+      "evidence":"CloudForge secured new investment and opened offices in India."
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"investment"
+    },
+    "comment":"fine-tuned output does not exactly match expected JSON"
+  },
+  {
+    "input":"Parliament in India passed an emergency law after debate.",
+    "expected":{
+      "task_type":"topic_classification",
+      "label":"world",
+      "confidence":"high",
+      "evidence":"Parliament in India passed law"
+    },
+    "base_output":{
+      "task_type":"information_extraction",
+      "label":"Parliament in India passed an emergency law after debate.",
+      "confidence":100,
+      "evidence":[
+        {
+          "source":"Indian parliament website",
+          "timestamp":"2023-04-05T14:00:00Z",
+          "details":"The Indian parliament passed the Emergency Provisions Act (EPRA) on April 5, 2023."
+        }
+      ]
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"passed"
+    },
+    "comment":"fine-tuned output does not exactly match expected JSON"
+  },
+  {
+    "input":"I am relieved and excited about the new offer.",
+    "expected":{
+      "task_type":"emotion_detection",
+      "label":"joy",
+      "confidence":"high",
+      "evidence":"relieved and excited"
+    },
+    "base_output":{
+      "task_type":"text",
+      "label":"positive_emotion",
+      "confidence":0.95,
+      "evidence":"I am relieved and excited"
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"relieved"
+    },
+    "comment":"fine-tuned output does not exactly match expected JSON"
+  },
+  {
+    "input":"The experience was average, but staff remained polite.",
+    "expected":{
+      "task_type":"sentiment_detection",
+      "label":"positive",
+      "confidence":"high",
+      "evidence":"staff remained polite"
+    },
+    "base_output":{
+      "task_type":"analyze_experience",
+      "label":"average_experience",
+      "confidence":0.7,
+      "evidence":[
+        "The experience was described as average.",
+        "Staff were noted to remain polite."
+      ]
+    },
+    "tuned_output":{
+      "task_type":"sentiment_analysis",
+      "label":"neutral",
+      "confidence":"moderate",
+      "evidence":"average"
+    },
+    "comment":"fine-tuned output does not exactly match expected JSON"
+  },
+  {
+    "input":"Final notice: verify your wallet to receive tokens.",
+    "expected":{
+      "task_type":"spam_detection",
+      "label":"spam",
+      "confidence":"medium",
+      "evidence":"verify your wallet"
+    },
+    "base_output":{
+      "task_type":"verify_wallet",
+      "label":"receive_tokens",
+      "confidence":1,
+      "evidence":"Final notice"
+    },
+    "tuned_output":{
+      "task_type":"sentiment",
+      "label":"negative",
+      "confidence":"high",
+      "evidence":"verify"
+    },
+    "comment":"fine-tuned output does not exactly match expected JSON"
+  }
+]
